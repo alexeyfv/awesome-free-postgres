@@ -22,6 +22,7 @@ To be included in this list, a PostgreSQL provider must meet all of the followin
 
 | Provider                                                                                                         | Space      | CPU     | RAM     | Backups                                                                                                                                                                                 |
 | ---------------------------------------------------------------------------------------------------------------- | ---------- | ------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Seemi.Cloud](https://cloud.seemi.net/products/postgresql) \*                                                    | 10 GB      | 0.5     | 1.2 GB  | Automated backups every 3 days, plus on-demand backups anytime. Restore included.                                                                                                       |
 | [aiven.io](https://aiven.io/docs/platform/concepts/free-plan)                                                    | 1 GB       | 1       | 1 GB    | [Daily backups](https://aiven.io/docs/products/postgresql/concepts/pg-backups). Restore is [paid-only](https://aiven.io/community/forum/t/how-do-i-get-mysql-backup-in-free-tier/1127). |
 | [filess.io](https://filess.io)                                                                                   | 2 × 10 MB  | N/A     | N/A     | Weekly backups                                                                                                                                                                          |
 | [mkdb.sh](https:/mkdb.sh)                                                                                        | 10 × 20 MB | N/A     | N/A     | ❌                                                                                                                                                                                      |
@@ -31,6 +32,8 @@ To be included in this list, a PostgreSQL provider must meet all of the followin
 | [tigerdata.com](https://www.tigerdata.com/blog/introducing-agentic-postgres-free-plan-experiment-ai-on-postgres) | 2 x 750 MB | N/A     | N/A     | 24h PITR                                                                                                                                                                                |
 | [layerbase.com](https://layerbase.com/pricing) \*\*                                                            | 5 GB       | 0.5     | 0.5 GB  | 1 manual backup slot                                                                                                                                                                    |
 
+\* **Seemi Cloud** free tier includes one database (PostgreSQL or MySQL) plus 5 GB of S3-compatible storage. AI agents can deploy both directly through its [MCP server](https://cloud.seemi.net/features/mcp).
+
 \*\* **Layerbase** free tier includes 7 other database engines besides PostgreSQL (MariaDB, SQLite, DuckDB, libSQL, Redis, Valkey, TypeDB) from the same account, with 2 databases total.
 
 ### 🛑 Limits
@@ -39,6 +42,7 @@ To be included in this list, a PostgreSQL provider must meet all of the followin
 
 | Provider                                                                                                         | Network                    | Other Limits              | Pause Policy                                                                                                                                       |
 | ---------------------------------------------------------------------------------------------------------------- | -------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Seemi.Cloud](https://cloud.seemi.net/products/postgresql)                                                       | Egress not billed (fair use) | 1 database                | Stops every few days unless renewed with a click in the portal (free, unlimited renewals)                                                          |
 | [aiven.io](https://aiven.io)                                                                                     | —                          | —                         | [Shuts down after inactivity; exact duration not specified](https://aiven.io/docs/platform/concepts/free-plan#free-plan-features-and-limitations). |
 | [filess.io](https://filess.io)                                                                                   | —                          | —                         | No pause                                                                                                                                           |
 | [mkdb.sh](https://mkdb.sh)                                                                                       | —                          | —                         | No pause                                                                                                                                           |
@@ -52,6 +56,7 @@ To be included in this list, a PostgreSQL provider must meet all of the followin
 
 | Provider                                                                                                     | Registration                     | Locations                       |
 | ------------------------------------------------------------------------------------------------------------ | -------------------------------- | ------------------------------- |
+| [Seemi.Cloud](https://cloud.seemi.net/products/postgresql)                                                   | Google, Microsoft                | Europe                          |
 | [aiven.io](https://aiven.io)                                                                                 | Email, Google, GitHub, Microsoft | US, Europe, Asia, South America |
 | [filess.io](https://filess.io) \*                                                                            | Email, Google                    | US, Europe, Asia                |
 | [mkdb.sh](https://mkdb.sh)                                                                                   | GitHub                           | US, Europe, Asia                |
